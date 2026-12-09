@@ -94,29 +94,29 @@ export const SKILL_CATEGORIES = [
 export const PROJECTS = [
   {
     id: "Hanglekiu",
-    title: "Hanglekiu Dental Clinic Website",
-    subtitle: "Clinic website & booking",
+    title: "Hanglekiu Dental Clinic",
+    subtitle: "Web Developer Intern",
     description:
-      "Dynamic clinic website using Laravel & MySQL with online booking and patient management.",
-    tags: ["Laravel", "MySQL"],
+      "I built the clinic's booking flow so patients can choose an open slot with their dentist. Staff can filter registration records and export them to CSV.",
+    tags: ["PHP", "Laravel", "Blade", "MySQL"],
     cta: { label: "Repository", href: "https://github.com/isactofficial/HangLeKiuDental.git", variant: "default" },
   },
   {
     id: "ping",
-    title: "Ping! - Kaki Lima Tracking App Recommendation System",
-    subtitle: "Weather-aware street food recommender",
+    title: "Ping! – Kaki Lima Tracking App",
+    subtitle: "AI Developer · Bangkit Capstone",
     description:
-      "Personalized street-food recommendations based on weather, temperature, and user ratings.",
-    tags: ["Python", "scikit-learn", "TensorFlow", "Recommender System"],
+      "I co-built a recommender for Indonesian street food. It filters dishes by weather and temperature, then ranks them using menu descriptions and customer ratings.",
+    tags: ["Python", "scikit-learn", "TensorFlow", "FastAPI"],
     cta: { label: "Repository", href: "https://github.com/Bangkit-KakiLima/Bangkit-KakiLima-Main.git", variant: "default" },
   },
   {
     id: "noteboost",
     title: "NoteBoost",
-    subtitle: "AI-assisted note-taking app",
+    subtitle: "Frontend Developer",
     description:
-      "I built the mobile and desktop screens where students upload a photo, edit the extracted text, and save their notes by class and subject.",
-    tags: ["React", "Tailwind CSS", "React Router"],
+      "I turned Figma designs into a responsive note editor. Students can upload a photo, refine the extracted text with AI, and save the note by class and subject.",
+    tags: ["JavaScript", "React", "React Router", "Tailwind CSS"],
     cta: { label: "Repository", href: "https://github.com/raythrp/NoteBoost", variant: "default" },
   }
 ];
