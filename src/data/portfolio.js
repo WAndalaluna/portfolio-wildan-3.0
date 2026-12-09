@@ -109,5 +109,14 @@ export const PROJECTS = [
       "Personalized street-food recommendations based on weather, temperature, and user ratings.",
     tags: ["Python", "scikit-learn", "TensorFlow", "Recommender System"],
     cta: { label: "Repository", href: "https://github.com/Bangkit-KakiLima/Bangkit-KakiLima-Main.git", variant: "default" },
+  },
+  {
+    id: "noteboost",
+    title: "NoteBoost",
+    subtitle: "AI-assisted note-taking app",
+    description:
+      "I built the mobile and desktop screens where students upload a photo, edit the extracted text, and save their notes by class and subject.",
+    tags: ["React", "Tailwind CSS", "React Router"],
+    cta: { label: "Repository", href: "https://github.com/raythrp/NoteBoost", variant: "default" },
   }
 ];
